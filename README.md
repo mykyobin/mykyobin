@@ -4,7 +4,6 @@
 
 ![SSAFY](https://img.shields.io/badge/SSAFY-16기_Python_트랙-1F6FEB?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-AI_·_Backend-6D28D9?style=for-the-badge)
-![Domain](https://img.shields.io/badge/Domain-Finance-0F766E?style=for-the-badge)
 [![Mail](https://img.shields.io/badge/Mail-mykyobin123@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mykyobin123@gmail.com)
 
 </div>
