@@ -94,7 +94,7 @@ SSAFY 개인 프로젝트 · 3일
 
 ## 🧰 기술
 
-| 구분 | |
+| 구분 | 기술 |
 |:--|:--|
 | **직접 코딩** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-학습_중-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
 | **사용** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
