@@ -24,7 +24,7 @@
 
 AI가 사기범 역할로 전화를 걸어 보이스피싱 대응을 훈련시키는 서비스
 
-[저장소 →](https://github.com/2026-financial-ai-challenge/ai-challenge-Backend)
+[제가 맡은 `ai/` 설명 →](https://github.com/2026-financial-ai-challenge/ai-challenge-Backend/blob/main/AI_README.md)<br>[팀 저장소](https://github.com/2026-financial-ai-challenge/ai-challenge-Backend)
 
 </td>
 <td width="33%" valign="top">
@@ -55,6 +55,7 @@ SSAFY 개인 프로젝트 · 3일
 ## 📞 안심피싱 — 우수상 (수여: 신한은행 은행장)
 
 [대회 페이지](https://daker.ai/public/hackathons/2026-finance-ai-challenge) · 주최 금융보안원 · 보이스피싱 대응훈련 아이디어를 제가 먼저 제안했습니다.
+팀 저장소의 루트에는 README가 없어서, 제가 맡은 부분은 [`AI_README.md`](https://github.com/2026-financial-ai-challenge/ai-challenge-Backend/blob/main/AI_README.md)에 정리되어 있습니다(통화 한 건의 흐름, 지시문 구성, 시나리오).
 
 | ✅ 제가 한 일 | ⛔ 제가 하지 않은 일 |
 |:--|:--|
