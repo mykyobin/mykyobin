@@ -96,15 +96,17 @@ SSAFY 개인 프로젝트 · 3일
 
 | 구분 | 기술 |
 |:--|:--|
-| **직접 코딩** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-학습_중-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
+| **직접 코딩** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) |
+| **학습 중** | ![Django](https://img.shields.io/badge/Django-학습_중-092E20?style=for-the-badge&logo=django&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-학습_중-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Vue](https://img.shields.io/badge/Vue-학습_중-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white) |
+| **SSAFY에서 배움** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
 | **사용** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
 
-> 프로젝트(안심피싱·몬딱가게·StarTrace)는 AI 코딩 도구로 구현했고, 저는 **기획 · 검증 · 판단**을 맡았습니다. 위 기술은 제가 직접 코딩해 본 범위입니다.
+> 프로젝트(안심피싱·몬딱가게·StarTrace)는 AI 코딩 도구로 구현했고, 저는 **기획 · 검증 · 판단**을 맡았습니다. 직접 코딩할 수 있는 기술은 Python입니다.
 
 ## 📚 지금 공부 중
 
 - SSAFY 교육과정 기본기 복습 · 정보처리기사 · SQLD
-- JavaScript · Vue 학습 중 (Vite로 실습), Node.js는 써 본 수준
+- Vite로 JavaScript · Vue 실습 중, Node.js는 써 본 수준
 - 자격: ADsP (2026.03 취득)
 - 매일 기록: [daily-study](https://github.com/mykyobin/daily-study)
 
