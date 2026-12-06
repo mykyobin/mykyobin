@@ -103,6 +103,7 @@ SSAFY 개인 프로젝트 · 3일
 ## 📚 지금 공부 중
 
 - SSAFY 교육과정 기본기 복습 · 정보처리기사 · SQLD
+- JavaScript · Vue 학습 중 (Vite로 실습), Node.js는 써 본 수준
 - 자격: ADsP (2026.03 취득)
 - 매일 기록: [daily-study](https://github.com/mykyobin/daily-study)
 
